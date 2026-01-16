@@ -135,6 +135,8 @@ def main():
             
             act=fn(act,r)
             fen,gen = genotipos_fenotipos_show(act)
+        
+        input("Pulsa enter para terminar")
             
 if __name__ == "__main__":
     main()
